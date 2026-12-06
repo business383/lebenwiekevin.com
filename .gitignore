@@ -1,0 +1,5 @@
+# Nur die fertige Website gehört ins Repository. hf_raw/ (KI-Rohbilder) NIE hochladen.
+hf_raw/
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,11 @@
+Schriften auf dieser Website / Fonts used on this website
+
+Inter          https://github.com/rsms/inter
+Archivo Narrow https://github.com/Omnibus-Type/ArchivoNarrow
+
+Beide Schriften stehen unter der SIL Open Font License, Version 1.1.
+Both fonts are licensed under the SIL Open Font License, Version 1.1.
+https://openfontlicense.org
+
+Die Copyright-Angaben stehen in den Schriftdateien selbst.
+The copyright notices are included in the font files.

@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lebenwiekevin</title>
+<meta name="description" content="Kevin Ushky (@lebenwiekevin) ist Food- und Lifestyle-Creator aus Frankfurt: Street Food, Restaurant-Tests und Kooperationen mit Marken.">
+<link rel="canonical" href="https://lebenwiekevin.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lebenwiekevin">
+<meta property="og:title" content="Lebenwiekevin – Food-Creator aus Frankfurt">
+<meta property="og:description" content="Street Food, Restaurant-Tests und Kooperationen mit Marken. Von Kevin Ushky aus Frankfurt.">
+<meta property="og:url" content="https://lebenwiekevin.com/">
+<meta property="og:image" content="https://lebenwiekevin.com/img/teilen.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kevin isst Street Food: drei Szenen aus seinen Videos">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f3ea">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0c1f19">
+<link rel="icon" href="img/logo.png">
+<link rel="apple-touch-icon" href="img/logo.png">
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/archivo-narrow-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* VOICE occasion: laut, hungrig und ehrlich wie Kevins Videos; das Impressum bleibt sachlich
+   IDEA Kevins Feed als Website: Reels wie Handys in der Hand, Untertitel-Schrift, Laufband wie im Stadion
+   PICTURE drei echte Reel-Standbilder, aufgefächert, mit laufenden Story-Balken und drehendem LWK-Sticker
+   COLOUR Creme #f6f3ea Grund, Waldgrün #12382e Schrift und Bänder, Gelb #f4c843 Akzent, Salbei #c2d1c4
+   TYPE Archivo Narrow 700 für Titel und Zahlen + Inter für Text
+   LAYOUT Laptop: Titel und Text links, Reels rechts, darunter Laufband; Handy: Titel, Reels, Text, Knöpfe
+   SPRACHE Deutsch steht im HTML, Englisch in data-en (Text) und data-en-alt/-label/-tip; Umschalter DE/EN im Menü
+   PRESSE Zeitung, Datum, eigener Kurztext und Link; nie Artikeltext oder Zeitungs-Logos übernehmen
+   RECHT Impressum (#impressum) und Datenschutz (#datenschutz) als eigene Ansichten; Schriften liegen in fonts/, nie von Google laden */
+@font-face{font-family:Inter;font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/inter-latin.woff2) format("woff2")}
+@font-face{font-family:"Archivo Narrow";font-style:normal;font-weight:600 700;font-display:swap;src:url(fonts/archivo-narrow-latin.woff2) format("woff2")}
+:root{color-scheme:light dark;--bg:light-dark(#f6f3ea,#0c1f19);--ink:light-dark(#12382e,#eef0e6);--mute:light-dark(#566b61,#a9b8ae);--line:light-dark(#d9ddd2,#24413a);--card:light-dark(#ffffff,#132a22);--band:light-dark(#12382e,#143a30);--cream:#f6f3ea;--sage:#c2d1c4;--yel:#f4c843;--olive:#8f8538;--forest:#12382e;--dark:#141a1c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}
+a:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--yel);outline-offset:3px;border-radius:6px}
+img{display:block;max-width:100%;height:auto}
+[hidden]{display:none!important}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.in{max-width:1200px;margin:0 auto}
+.band{padding:clamp(52px,6vw,92px) max(5vw,18px)}
+.big{font-family:"Archivo Narrow","Arial Narrow",Arial,sans-serif;font-weight:700;text-transform:uppercase;line-height:.95;letter-spacing:-.005em;margin:0;text-wrap:balance}
+h2.big{font-size:clamp(40px,5.8vw,72px)}
+.sub{color:var(--mute);margin:14px 0 36px;max-width:38em;font-size:17px}
+svg.i{width:20px;height:20px;flex:none}
+
+/* Navigation */
+.nav{position:sticky;top:0;z-index:20;background:var(--bg);padding:12px max(5vw,18px);border-bottom:2px solid var(--ink)}
+.nav .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 20px}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-family:"Archivo Narrow",sans-serif;font-weight:700;font-size:21px}
+.brand img{width:44px;height:44px;border-radius:50%;background:#fff;border:2px solid var(--ink)}
+.nav ul{list-style:none;margin:0 0 0 auto;padding:0;display:flex;flex-wrap:wrap;gap:2px}
+.nav ul a{display:inline-flex;align-items:center;min-height:44px;padding:0 13px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px}
+.nav ul a:hover{background:var(--line)}
+.nav ul a[aria-current=page],.nav ul a.on{background:var(--ink);color:var(--bg)}
+.nav ul a.cta{background:var(--yel);color:var(--forest);border:2px solid var(--forest)}
+.lang{display:flex;gap:2px;padding:2px;border:2px solid var(--ink);border-radius:999px}
+.lang button{min-width:40px;min-height:36px;padding:0 10px;border:0;border-radius:999px;background:none;color:inherit;font:700 14px/1 Inter,system-ui,sans-serif;cursor:pointer}
+.lang button:hover{background:var(--line)}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.lang button:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+
+/* Kopf */
+.hero{padding:clamp(28px,4vw,56px) max(5vw,18px) clamp(44px,5vw,72px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);grid-template-areas:"t p" "c p";gap:0 clamp(24px,4vw,64px)}
+.ht{grid-area:t;align-self:end}
+.hc{grid-area:c}
+.hero h1{font-size:clamp(52px,7vw,94px)}
+.lead{font-size:clamp(17px,1.6vw,19px);margin:22px 0 26px;max-width:31em}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:9px;min-height:48px;padding:0 20px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap;border:2px solid var(--ink);background:var(--bg);box-shadow:3px 3px 0 var(--ink);transition:translate .15s,box-shadow .15s}
+.btn.solid{background:var(--yel);color:var(--forest);border-color:var(--forest);box-shadow:3px 3px 0 var(--forest)}
+.btn:hover{translate:-2px -2px;box-shadow:5px 5px 0 var(--ink)}
+.btn:active{translate:2px 2px;box-shadow:0 0 0 var(--ink)}
+.stat{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin:30px 0 0;padding-top:22px;border-top:2px solid var(--ink)}
+.stat b{font-family:"Archivo Narrow",sans-serif;font-size:clamp(46px,5.2vw,68px);line-height:1}
+.stat span{color:var(--mute);max-width:14em;line-height:1.35}
+.reels{grid-area:p;align-self:center;position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:clamp(8px,1.4vw,16px);padding:8px 8px 0}
+.reel{position:relative;display:block;aspect-ratio:9/16;border-radius:clamp(14px,1.8vw,24px);overflow:hidden;background:var(--forest);border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink);animation:bob 6s ease-in-out infinite;transition:rotate .3s,scale .3s}
+.reel:nth-child(1){rotate:-5deg;margin-top:clamp(26px,4vw,52px);animation-delay:-1s}
+.reel:nth-child(2){z-index:1;animation-delay:-3s}
+.reel:nth-child(3){rotate:5deg;margin-top:clamp(26px,4vw,52px);animation-delay:-4.5s}
+.reel:hover,.reel:focus-visible{rotate:0deg;scale:1.05;z-index:3}
+.reel img{width:100%;height:100%;object-fit:cover}
+.reel::before{content:"";position:absolute;inset:0 0 auto;height:44px;background:linear-gradient(rgba(0,0,0,.4),transparent);z-index:1}
+.bars{position:absolute;left:9px;right:9px;top:9px;display:flex;gap:4px;z-index:2}
+.bars i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.45);overflow:hidden}
+.bars i::after{content:"";display:block;height:100%;background:#fff;transform:scaleX(0);transform-origin:left}
+.bars i:first-child::after{transform:none}
+.bars i:nth-child(2)::after{animation:story 7s linear infinite}
+.reel:nth-child(2) .bars i:nth-child(2)::after{animation-delay:-2.5s}
+.reel:nth-child(3) .bars i:nth-child(2)::after{animation-delay:-5s}
+.pinl{position:absolute;left:8px;right:8px;bottom:8px;display:flex;align-items:center;gap:5px;padding:6px 9px;border-radius:999px;background:rgba(12,31,25,.8);color:#fff;font-size:13px;font-weight:600;line-height:1.2;z-index:2}
+.pinl svg{width:14px;height:14px;flex:none}
+.sticker{position:absolute;left:clamp(-44px,-3vw,-8px);bottom:clamp(-40px,-3vw,-14px);width:clamp(86px,10vw,132px);aspect-ratio:1;z-index:4;pointer-events:none}
+.sticker svg{width:100%;height:100%;animation:spin 22s linear infinite}
+.sticker text{font:700 19px "Archivo Narrow",sans-serif;fill:var(--forest);letter-spacing:.02em}
+.sticker img{position:absolute;inset:24%;width:52%;height:52%;border-radius:50%;background:#fff;border:2px solid var(--forest)}
+.more{grid-column:1/-1;justify-self:end;margin-top:22px;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+.rise{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.d1{animation-delay:.12s}.d2{animation-delay:.24s}
+
+/* Laufband */
+.ticker{background:var(--band);color:var(--cream);overflow:hidden;padding:18px 0;border-block:2px solid var(--ink)}
+.track{display:flex;align-items:center;flex-wrap:wrap;gap:26px;max-width:calc(1200px + 2 * max(5vw,18px));margin:0 auto;padding:0 max(5vw,18px);list-style:none}
+.ticker .track{font-family:"Archivo Narrow",sans-serif;font-weight:700;font-size:clamp(30px,4.2vw,54px);line-height:1;text-transform:uppercase;white-space:nowrap}
+.ticker svg{width:.62em;height:.62em;color:var(--yel);flex:none}
+.run{overflow:hidden}
+.run .track{flex-wrap:nowrap;width:max-content;max-width:none;margin:0;padding:0;animation:slide var(--dur,40s) linear infinite}
+.run[data-dir=right] .track{animation-direction:reverse}
+.run:hover .track{animation-play-state:paused}
+
+/* Themen */
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.tcard{background:var(--card);border-radius:22px;overflow:hidden;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);transition:translate .2s,box-shadow .2s}
+.tcard:hover{translate:-3px -3px;box-shadow:8px 8px 0 var(--ink)}
+.tcard img{width:100%;aspect-ratio:1/1;object-fit:cover;transition:scale .6s cubic-bezier(.2,.8,.2,1)}
+.tcard:hover img{scale:1.07}
+.tcard div{padding:20px 22px 24px;border-top:2px solid var(--ink)}
+.tcard h3{font-family:"Archivo Narrow",sans-serif;font-size:27px;line-height:1.05;margin:0 0 8px;text-transform:uppercase}
+.tcard p{margin:0;color:var(--mute)}
+
+/* Zahlen */
+.nums{background:var(--band);color:var(--cream)}
+.nums .sub{color:var(--sage)}
+.plat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 44px}
+.pcol{border-top:2px solid var(--sage);padding-top:16px}
+.nums h3{display:flex;align-items:center;gap:8px;margin:0 0 18px;font-size:15px;font-weight:700;color:var(--cream)}
+.nums h3 svg{color:var(--yel)}
+.kv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 20px}
+.kv p{margin:0}
+.kv b{display:block;font-family:"Archivo Narrow",sans-serif;font-size:clamp(44px,5.4vw,70px);line-height:1}
+.kv span{display:block;color:var(--sage);font-size:15px;margin-top:6px}
+.aud{margin-top:52px;border-top:2px solid var(--sage);padding-top:16px}
+.seg{display:flex;gap:2px;height:28px}
+.seg>span{position:relative;display:flex;align-items:center;padding:0 10px;border-radius:4px;color:var(--dark);font-weight:700;font-size:14px;white-space:nowrap;cursor:default}
+.seg .m{flex:59.5;background:var(--yel)}
+.seg .w{flex:40.5;background:var(--olive)}
+.seg>span:hover::after,.seg>span:focus-visible::after{content:attr(data-tip);position:absolute;left:0;bottom:calc(100% + 8px);padding:6px 10px;border-radius:8px;background:var(--cream);color:var(--forest);font-size:13px;white-space:nowrap;z-index:2}
+.go .seg>span{animation:grow 1s cubic-bezier(.2,.8,.2,1) both}
+.go .seg .w{animation-delay:.18s}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;list-style:none;margin:10px 0 0;padding:0;font-size:15px}
+.legend li{display:flex;align-items:center;gap:7px}
+.sw{width:12px;height:12px;border-radius:3px}
+.aud .kv{margin-top:30px}
+.fyp{margin-top:44px;background:var(--yel);color:var(--forest);border-radius:22px;padding:24px clamp(20px,3vw,34px);border:2px solid var(--forest)}
+.fyp h3{color:var(--forest)}
+.fyp .kv span{color:var(--forest)}
+.note{margin:22px 0 0;color:var(--sage);font-size:14px;max-width:60em}
+
+/* Presse: Zeitungsausschnitte, leicht schief angepinnt */
+.press{border-bottom:2px solid var(--ink)}
+.clip{position:relative;display:flex;flex-direction:column;background:var(--card);border:2px solid var(--ink);border-radius:22px;padding:22px 24px;box-shadow:5px 5px 0 var(--ink);rotate:-1.2deg;transition:translate .2s,box-shadow .2s,rotate .2s}
+.clip:nth-child(2){rotate:.9deg}
+.clip:nth-child(3){rotate:-.5deg}
+.clip:hover,.clip:has(a:focus-visible){rotate:0deg;translate:-3px -3px;box-shadow:8px 8px 0 var(--ink)}
+.clip:has(a:focus-visible){outline:3px solid var(--yel);outline-offset:3px}
+.clip h3{font-family:Georgia,"Times New Roman",serif;font-size:clamp(25px,2.4vw,30px);line-height:1.1;letter-spacing:-.01em;margin:0;padding-bottom:12px;border-bottom:4px double var(--ink)}
+.clip time{display:block;margin:12px 0 8px;color:var(--mute);font-size:14px;font-weight:600}
+.clip p{margin:0 0 20px}
+.clip a{margin-top:auto;font-weight:700;text-decoration:none}
+.clip a::after{content:"";position:absolute;inset:0;border-radius:20px}
+.clip a:focus-visible{outline:none}
+.clip:hover a{text-decoration:underline}
+
+/* Marken */
+.marq{position:relative;padding:8px 0 14px;margin-inline:calc(-1 * max(5vw,18px))}
+.marq.run::before,.marq.run::after{content:"";position:absolute;top:0;bottom:0;width:min(9vw,110px);z-index:1;pointer-events:none}
+.marq.run::before{left:0;background:linear-gradient(90deg,var(--bg),transparent)}
+.marq.run::after{right:0;background:linear-gradient(-90deg,var(--bg),transparent)}
+.ctl{display:flex;justify-content:flex-end;padding-top:10px}
+.pb{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);font:600 14px/1 Inter,system-ui,sans-serif;cursor:pointer}
+.pb:hover{background:var(--line)}
+.pb:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+.pb svg{width:14px;height:14px}
+.pb .play,.still .pb .pause{display:none}
+.still .pb .play{display:block}
+.still *,.still *::before,.still *::after{animation-play-state:paused!important}
+.marq+.marq{margin-top:4px}
+.logos{gap:16px}
+.logos li{flex:none;width:clamp(132px,13vw,176px);height:clamp(84px,8vw,104px);display:grid;place-items:center;padding:12px 18px;background:#fff;border:2px solid var(--ink);border-radius:18px;box-shadow:4px 4px 0 var(--ink)}
+.logos img{max-width:100%;max-height:clamp(50px,5vw,68px);object-fit:contain}
+.ways{margin-top:clamp(56px,7vw,96px)}
+.wcard{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:0;background:var(--card);border:2px solid var(--ink);border-radius:22px;padding:24px 24px 26px;box-shadow:5px 5px 0 var(--ink);transition:translate .2s,box-shadow .2s}
+.wcard:hover{translate:-3px -3px;box-shadow:8px 8px 0 var(--ink)}
+.wcard h3{font-family:"Archivo Narrow",sans-serif;font-size:clamp(24px,2.2vw,28px);line-height:1.05;margin:0 0 6px;text-transform:uppercase}
+.wcard .for{color:var(--mute);margin:0 0 14px}
+.wcard ul{margin:0;padding:0 0 0 18px}
+.wcard li{margin:4px 0}
+.ask{margin:28px 0 0;font-weight:600}
+
+/* Kontakt */
+.contact{background:var(--yel);color:var(--forest)}
+.contact .in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px 56px;align-items:center}
+.contact p{margin:16px 0 0;font-size:18px;max-width:30em}
+.mailc{display:block;background:var(--forest);color:var(--cream);border-radius:22px;padding:26px 28px;text-decoration:none;border:2px solid var(--forest);box-shadow:6px 6px 0 var(--forest);transition:translate .2s,box-shadow .2s}
+.mailc:hover{translate:-3px -3px;box-shadow:9px 9px 0 var(--forest)}
+.mailc small{display:block;font-size:14px;color:var(--sage);margin-bottom:4px}
+.mailc b{display:block;font-size:clamp(16px,4.4vw,24px);overflow-wrap:anywhere}
+.mailc span{display:block;margin-top:12px;color:var(--sage);font-size:15px}
+.socials{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.socials a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--forest);font-weight:700;text-decoration:none;font-size:15px;transition:background .2s,color .2s}
+.socials a:hover{background:var(--forest);color:var(--yel)}
+
+/* Footer */
+.foot{background:var(--band);color:var(--cream);padding:30px max(5vw,18px)}
+.foot .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 28px;align-items:center;font-size:15px}
+.foot .brand img{width:36px;height:36px;border-color:var(--cream)}
+.foot nav{display:flex;flex-wrap:wrap;gap:2px 18px}
+.foot a{min-height:44px;display:inline-flex;align-items:center;font-weight:600}
+.foot p{margin:0;color:var(--sage)}
+
+/* Impressum */
+.imp{max-width:680px;margin:0 auto;padding:clamp(36px,6vw,72px) max(6vw,20px) 64px}
+.back{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--mute);text-decoration:none;margin-bottom:18px}
+.back:hover{color:var(--ink)}
+.imp .head{padding-bottom:28px;border-bottom:2px solid var(--ink)}
+.imp h1{font-size:clamp(40px,7vw,60px)}
+.imp .scope{margin:16px 0 0;color:var(--mute);font-size:15px}
+.imp section{padding:26px 0;border-bottom:1px solid var(--line)}
+.imp h2{font-size:13px;font-weight:600;color:var(--mute);margin:0 0 10px}
+.imp .addr{font-size:clamp(20px,3.4vw,24px);line-height:1.4;font-weight:600;margin:0;font-style:normal}
+.imp .co{font-weight:400;color:var(--mute)}
+.imp p{margin:0}
+.imp dl{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:6px 12px;margin:0}
+.imp dt{color:var(--mute)}
+.imp dd{margin:0;overflow-wrap:anywhere}
+.nowrap{white-space:nowrap}
+.imp .legal{padding:34px 0 8px;border-bottom:0}
+.imp .legal h2.t{font-size:22px;font-weight:700;color:var(--ink);margin:0 0 22px}
+.imp h3{font-size:16px;font-weight:600;margin:24px 0 6px}
+.imp .legal p{max-width:66ch}
+.imp .legal p+p{margin-top:10px}
+.imp .stand{padding-top:22px;color:var(--mute);font-size:14px}
+.imp address+dl{margin-top:14px}
+.imp .short{font-size:18px;max-width:60ch}
+
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -10px}}
+@keyframes story{to{transform:scaleX(1)}}
+@keyframes spin{to{transform:rotate(1turn)}}
+@keyframes rise{from{opacity:0;translate:0 26px}}
+@keyframes slide{to{transform:translateX(calc(-1 * var(--w,0px)))}}
+@keyframes grow{from{clip-path:inset(0 100% 0 0)}}
+
+@media(max-width:900px){html{scroll-padding-top:16px}.nav{position:static}.nav ul{order:2;flex-basis:100%;margin-left:0}.lang{order:1;margin-left:auto}.grid3{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.grid3>:last-child{grid-column:1/-1}.grid3>.tcard:last-child img{aspect-ratio:16/9}.contact .in{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.hero .in{grid-template-columns:minmax(0,1fr);grid-template-areas:"t" "p" "c"}.reels{margin:22px 0 10px}.plat{grid-template-columns:minmax(0,1fr);gap:36px}.reel:nth-child(1){rotate:-3deg}.reel:nth-child(3){rotate:3deg}.reel{border-width:2px;box-shadow:4px 4px 0 var(--ink)}}
+@media(max-width:560px){.nav li:has(a[href="#impressum"]){display:none}.nav ul a{padding:0 10px;font-size:14px}.grid3{grid-template-columns:minmax(0,1fr)}.tcard img,.grid3>.tcard:last-child img{aspect-ratio:4/3}.pinl{font-size:11px;padding:4px 7px;left:5px;right:5px;bottom:5px}.kv{gap:18px 14px}.kv b{font-size:38px}.kv .wide{grid-column:1/-1}.mailc{padding:22px}.bars{left:6px;right:6px;top:6px;gap:3px}}
+@media(max-width:420px){.imp dl{grid-template-columns:1fr;gap:0}.imp dd{margin-bottom:10px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="tt" viewBox="0 0 24 24"><path fill="currentColor" d="M16.6 3c.4 2.2 1.8 3.7 4 4v3.1c-1.5 0-2.9-.4-4-1.2v6.3c0 3.4-2.7 5.8-5.9 5.8S5 18.6 5 15.3c0-3.4 2.9-6 6.4-5.7v3.2c-1.6-.3-3.2.8-3.2 2.5 0 1.4 1.1 2.6 2.6 2.6 1.6 0 2.7-1.1 2.7-2.9V3h3.1z"/></symbol>
+  <symbol id="sc" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 3c3 0 5 2.2 5 5.2v2.4l1.5-.5c.6-.2 1 .5.6.9-.6.6-1.4.9-2.1 1.1.7 1.8 2 3 3.6 3.5.4.1.4.6.1.8-.7.4-1.5.6-2.3.7-.2.6-.3 1.3-1 1.3-.7 0-1.5-.4-2.6-.1-1 .3-1.6 1.5-2.8 1.5s-1.8-1.2-2.8-1.5c-1.1-.3-1.9.1-2.6.1-.7 0-.8-.7-1-1.3-.8-.1-1.6-.3-2.3-.7-.3-.2-.3-.7.1-.8 1.6-.5 2.9-1.7 3.6-3.5-.7-.2-1.5-.5-2.1-1.1-.4-.4 0-1.1.6-.9l1.5.5V8.2C7 5.2 9 3 12 3z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1.5l2.6 7.1 7.4.2-5.9 4.6 2.1 7.2L12 16.4l-6.2 4.2 2.1-7.2L2 8.8l7.4-.2z"/></symbol>
+</svg>
+
+<header class="nav">
+  <div class="in">
+    <a class="brand" href="#start"><img src="img/logo.png" width="192" height="192" alt="">lebenwiekevin</a>
+    <ul>
+      <li><a href="#themen" data-en="Topics">Themen</a></li>
+      <li><a href="#zahlen" data-en="Stats">Zahlen</a></li>
+      <li><a href="#marken" data-en="For brands">Für Marken</a></li>
+      <li><a href="#impressum" data-en="Legal notice">Impressum</a></li>
+      <li><a class="cta" href="#kontakt" data-en="Contact">Kontakt</a></li>
+    </ul>
+    <div class="lang" role="group" aria-label="Sprache" data-en-label="Language">
+      <button type="button" data-set="de" lang="de" aria-label="Deutsch" aria-pressed="true">DE</button>
+      <button type="button" data-set="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ STARTSEITE ============ -->
+<main id="v-start">
+  <section class="hero" id="start">
+    <div class="in">
+      <div class="ht rise">
+        <h1 class="big" data-en="Bib on. Battle on.">Lätzchen an. Schlacht fängt an.</h1>
+      </div>
+      <div class="reels rise d1">
+        <a class="reel" href="https://www.instagram.com/lebenwiekevin/"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><img src="img/reel-perser.jpg" width="640" height="1184" alt="Kevin reißt ein Stück Hähnchen mit Berberitzen auseinander, Titel: Perser geheim?!" data-en-alt="Kevin pulls apart a piece of chicken with barberries, title: Perser geheim?!" style="object-position:50% 0"></a>
+        <a class="reel" href="https://www.instagram.com/lebenwiekevin/"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><img src="img/reel-souvlaki.jpg" width="640" height="1000" alt="Kevin mit zwei Männern von SouvlakiLand und einem ganzen gegrillten Lamm" data-en-alt="Kevin with two men from SouvlakiLand and a whole grilled lamb" style="object-position:47% 50%"><span class="pinl"><svg><use href="#pin"/></svg>SouvlakiLand, Frankfurt</span></a>
+        <a class="reel" href="https://www.instagram.com/lebenwiekevin/"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><img src="img/reel-ramen.jpg" width="640" height="936" alt="Kevin hält Ramen-Nudeln aus zwei Schüsseln hoch, Titel: Ramen wie in Japan?!" data-en-alt="Kevin holds up ramen noodles from two bowls, title: Ramen wie in Japan?!"></a>
+        <div class="sticker" aria-hidden="true">
+          <svg viewBox="0 0 200 200"><defs><path id="ring" d="M100,100 m-76,0 a76,76 0 1,1 152,0 a76,76 0 1,1 -152,0"/></defs><circle cx="100" cy="100" r="98" fill="#f4c843" stroke="#12382e" stroke-width="3"/><text><textPath href="#ring" textLength="470" lengthAdjust="spacing">GOOD FOOD • BIG REACTIONS • GOOD FOOD • BIG REACTIONS •</textPath></text></svg>
+          <img src="img/logo.png" alt="">
+        </div>
+        <a class="more" href="https://www.instagram.com/lebenwiekevin/" data-en="All videos on Instagram →">Alle Videos auf Instagram →</a>
+      </div>
+      <div class="hc rise d2">
+        <p class="lead" data-en="Kevin Ushky is a food and lifestyle creator from Frankfurt. Street food, restaurant discoveries and culinary adventures, with honest reactions, a real appetite and a personality people remember.">Kevin Ushky ist Food- und Lifestyle-Creator aus Frankfurt. Street Food, Restaurant-Entdeckungen und kulinarische Abenteuer, mit ehrlichen Reaktionen, echtem Appetit und einer Persönlichkeit, die man sich merkt.</p>
+        <div class="btns">
+          <a class="btn solid" href="https://www.instagram.com/lebenwiekevin/"><svg class="i"><use href="#ig"/></svg>Instagram</a>
+          <a class="btn" href="https://www.tiktok.com/@lebenwiekevin"><svg class="i"><use href="#tt"/></svg>TikTok</a>
+          <a class="btn" href="https://www.snapchat.com/add/lebenwiekevin"><svg class="i"><use href="#sc"/></svg>Snapchat</a>
+        </div>
+        <p class="stat"><b data-count data-en="30M+">30 Mio.+</b><span data-en="views per month across all platforms">Aufrufe pro Monat auf allen Plattformen</span></p>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" data-marq data-speed="70" aria-hidden="true">
+    <ul class="track">
+      <li>Good Food</li><li><svg><use href="#star"/></svg></li>
+      <li>Big Reactions</li><li><svg><use href="#star"/></svg></li>
+      <li>Street Food</li><li><svg><use href="#star"/></svg></li>
+      <li data-en="Restaurant Tests">Restaurant-Tests</li><li><svg><use href="#star"/></svg></li>
+      <li>Food Challenges</li><li><svg><use href="#star"/></svg></li>
+      <li data-en="From Frankfurt">Aus Frankfurt</li><li><svg><use href="#star"/></svg></li>
+    </ul>
+  </div>
+
+  <section class="band" id="themen">
+    <div class="in">
+      <h2 class="big" data-en="Good food. Big reactions.">Gutes Essen. Große Reaktionen.</h2>
+      <p class="sub" data-en="That's what Kevin is all about. Plus food challenges where the bib is mandatory.">Darum dreht sich alles bei Kevin. Dazu kommen Food Challenges, bei denen das Lätzchen Pflicht ist.</p>
+      <div class="grid3">
+        <article class="tcard">
+          <img src="img/foto-street.jpg" width="528" height="934" alt="Kevin mit einem Dessert auf einer belebten Straße bei Nacht" data-en-alt="Kevin with a dessert on a busy street at night" loading="lazy" style="object-position:50% 70%">
+          <div><h3>Street Food</h3><p data-en="If it's served on the street, he tries it. Ideally right on the spot.">Was auf der Straße auf den Teller kommt, wird probiert. Am liebsten direkt vor Ort.</p></div>
+        </article>
+        <article class="tcard">
+          <img src="img/foto-pasta.jpg" width="396" height="702" alt="Kevin isst Spaghetti auf einer Restaurant-Terrasse" data-en-alt="Kevin eats spaghetti on a restaurant terrace" loading="lazy" style="object-position:50% 45%">
+          <div><h3 data-en="Restaurant discoveries">Restaurant-Entdeckungen</h3><p data-en="New places and old favorites, honestly tested. You can tell from his face whether it's good.">Neue Lokale und alte Lieblinge, ehrlich getestet. Ob es schmeckt, sieht man an seinem Gesicht.</p></div>
+        </article>
+        <article class="tcard">
+          <img src="img/foto-korea.jpg" width="396" height="702" alt="Kevin in einem traditionellen koreanischen Gewand in einem Café" data-en-alt="Kevin in traditional Korean clothing in a café" loading="lazy" style="object-position:50% 60%">
+          <div><h3 data-en="Cultural food experiences">Kulturelle Food-Erlebnisse</h3><p data-en="Other cuisines, other countries and their traditions, with zero hesitation.">Andere Küchen, andere Länder und ihre Traditionen, ganz ohne Berührungsangst.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band nums" id="zahlen">
+    <div class="in">
+      <h2 class="big" data-en="The numbers.">Die Zahlen.</h2>
+      <p class="sub" data-en="Reach, discovery and the people behind the views.">Reichweite, Entdeckung und die Menschen hinter den Videos.</p>
+      <div class="plat">
+        <div class="pcol">
+          <h3><svg class="i"><use href="#tt"/></svg>TikTok</h3>
+          <div class="kv"><p><b data-count>106K+</b><span data-en="Followers">Follower</span></p><p><b data-count data-en="~20M">~20 Mio.</b><span data-en="views per month">Aufrufe pro Monat</span></p></div>
+        </div>
+        <div class="pcol">
+          <h3><svg class="i"><use href="#ig"/></svg>Instagram</h3>
+          <div class="kv"><p><b data-count>75K+</b><span data-en="Followers">Follower</span></p><p><b data-count data-en="25M+">25 Mio.+</b><span data-en="views in 60 days">Aufrufe in 60 Tagen</span></p></div>
+        </div>
+      </div>
+      <div class="aud" data-grow>
+        <h3 data-en="Instagram audience">Publikum auf Instagram</h3>
+        <div class="seg" role="group" aria-label="Geschlecht" data-en-label="Gender">
+          <span class="m" tabindex="0" data-tip="Männer: 59,5 %" data-en-tip="Men: 59.5%"><span data-en="59.5%">59,5 %</span><span class="vh" data-en=" men"> Männer</span></span>
+          <span class="w" tabindex="0" data-tip="Frauen: 40,5 %" data-en-tip="Women: 40.5%"><span data-en="40.5%">40,5 %</span><span class="vh" data-en=" women"> Frauen</span></span>
+        </div>
+        <ul class="legend" aria-hidden="true"><li><i class="sw" style="background:var(--yel)"></i><span data-en="Men">Männer</span></li><li><i class="sw" style="background:var(--olive)"></i><span data-en="Women">Frauen</span></li></ul>
+        <div class="kv"><p><b>25–34</b><span data-en="Core age group">Kern-Altersgruppe</span></p><p class="wide"><b data-en="Germany">Deutschland</b><span data-en="Top country">Wichtigstes Land</span></p></div>
+      </div>
+      <div class="fyp">
+        <h3 data-en="How people discover Kevin on TikTok">So wird Kevin auf TikTok entdeckt</h3>
+        <div class="kv"><p><b data-count data-en="90%+">90 %+</b><span data-en="of views come from the For You page">der Aufrufe über die For-You-Page</span></p><p><b data-count data-en="80%+">80 %+</b><span data-en="new viewers">neue Zuschauer</span></p></div>
+      </div>
+      <p class="note" data-en="Figures from management, as of 2026. Time periods differ by metric. Views are not unique people.">Zahlen vom Management, Stand 2026. Die Zeiträume sind je Kennzahl unterschiedlich. Aufrufe sind keine einzelnen Personen.</p>
+    </div>
+  </section>
+
+  <section class="band press" id="presse">
+    <div class="in">
+      <h2 class="big" data-en="In the press.">In der Presse.</h2>
+      <p class="sub" data-en="When Kevin eats, the papers take notes.">Wenn Kevin isst, schreibt die Zeitung mit.</p>
+      <div class="grid3">
+        <article class="clip">
+          <h3>Frankfurter Rundschau</h3>
+          <time datetime="2025-11-15" data-en="November 15, 2025">15. November 2025</time>
+          <p data-en="Profile: the paper joins Kevin on a shoot and talks about his restaurant tests, his humor and his success on TikTok.">Porträt: Die Zeitung ist beim Dreh dabei. Es geht um Kevins Restaurant-Tests, seinen Humor und seinen Erfolg auf TikTok.</p>
+          <a href="https://www.fr.de/frankfurt/sachsenhausen-ort29377/frankfurter-foodblogger-lebenwiekevin-begeistert-auf-tiktok-94038736.html" data-en="Read article<span class='vh'> in the Frankfurter Rundschau</span> <span aria-hidden='true'>→</span>">Artikel lesen<span class="vh"> in der Frankfurter Rundschau</span> <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="clip">
+          <h3>baden24.de</h3>
+          <time datetime="2025-11-05" data-en="November 5, 2025">5. November 2025</time>
+          <p data-en="A report on Karlsruhe's viral octopus döner, featuring Kevin's TikTok and the comments under it.">Bericht über den viralen Oktopus-Döner in Karlsruhe, mit Kevins TikTok-Video und den Kommentaren darunter.</p>
+          <a href="https://www.baden24.de/baden/neuer-food-trend-aus-karlsruhe-oktopus-doener-vom-drehspiess-tiktok-wo-offen-instagram-waldstrasse-94023212.html" data-en="Read article<span class='vh'> on baden24.de</span> <span aria-hidden='true'>→</span>">Artikel lesen<span class="vh"> auf baden24.de</span> <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="clip">
+          <h3>Frankfurter Neue Presse</h3>
+          <time datetime="2025-03-07" data-en="March 7, 2025">7. März 2025</time>
+          <p data-en="Kevin reviews restaurants in rhyme, and his videos go viral.">Kevin bewertet Restaurants in Reimen, und seine Videos gehen viral.</p>
+          <a href="https://www.fnp.de/frankfurt/frankfurter-testet-restaurants-und-stellt-bewertung-93612252.html" data-en="Read article<span class='vh'> in the Frankfurter Neue Presse</span> <span aria-hidden='true'>→</span>">Artikel lesen<span class="vh"> in der Frankfurter Neue Presse</span> <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="marken">
+    <div class="in">
+      <h2 class="big" data-en="Good company.">Gute Gesellschaft.</h2>
+      <p class="sub" data-en="Selected brands Kevin has worked with.">Ausgewählte Marken, mit denen Kevin schon gearbeitet hat.</p>
+    </div>
+    <div class="marq" data-marq data-speed="45">
+      <ul class="track logos">
+        <li><img src="img/marken/coca-cola.png" alt="Coca-Cola"></li>
+        <li><img src="img/marken/porsche.png" alt="Porsche"></li>
+        <li><img src="img/marken/volkswagen.png" alt="Volkswagen"></li>
+        <li><img src="img/marken/uber-eats.png" alt="Uber Eats"></li>
+        <li><img src="img/marken/airalo.png" alt="Airalo"></li>
+        <li><img src="img/marken/nestle.png" alt="Nestlé"></li>
+        <li><img src="img/marken/bolt.png" alt="Bolt"></li>
+      </ul>
+    </div>
+    <div class="marq" data-marq data-speed="38" data-dir="right">
+      <ul class="track logos">
+        <li><img src="img/marken/flatpay.png" alt="Flatpay"></li>
+        <li><img src="img/marken/kerrygold.png" alt="Kerrygold"></li>
+        <li><img src="img/marken/nissin.png" alt="Nissin"></li>
+        <li><img src="img/marken/cini-minis.png" alt="Cini Minis"></li>
+        <li><img src="img/marken/lion.png" alt="Lion Cereal"></li>
+        <li><img src="img/marken/kan-zen-meal.png" alt="Kan Zen Meal"></li>
+      </ul>
+    </div>
+    <div class="in ctl">
+      <button class="pb" id="still" type="button" hidden><svg class="pause" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M3 2h3.5v12H3zM9.5 2H13v12H9.5z"/></svg><svg class="play" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M4 2l10 6-10 6z"/></svg><span>Bewegung anhalten</span></button>
+    </div>
+    <div class="in ways">
+      <h2 class="big" data-en="How we work together.">So arbeiten wir zusammen.</h2>
+      <p class="sub" data-en="A great fit for food and drinks, restaurants and leisure, and products from Kevin's everyday life. Every collaboration is tailored to your brand.">Passt gut zu Food und Drinks, Restaurants und Freizeit und zu Produkten aus Kevins Alltag. Jede Zusammenarbeit wird auf eure Marke zugeschnitten.</p>
+      <div class="grid3">
+        <article class="wcard">
+          <h3 data-en="Local partnerships">Lokale Partnerschaften</h3>
+          <p class="for" data-en="For restaurants, local businesses and regional brands.">Für Restaurants, lokale Betriebe und regionale Marken.</p>
+          <ul><li data-en="TikTok video">TikTok-Video</li><li data-en="Instagram Reel">Instagram-Reel</li><li data-en="Instagram Story with 2–3 slides">Instagram-Story mit 2–3 Slides</li><li data-en="Snapchat spot">Snapchat-Spot</li></ul>
+        </article>
+        <article class="wcard">
+          <h3 data-en="Product placements">Produkt&shy;platzierungen</h3>
+          <p class="for" data-en="For brands that want their product in Kevin's videos.">Für Marken, die ihr Produkt in Kevins Videos bringen wollen.</p>
+          <ul><li data-en="TikTok video with product integration">TikTok-Video mit Produktintegration</li><li data-en="Instagram Reel as a cross-post">Instagram-Reel als Cross-Post</li><li data-en="Instagram Story with 2–3 slides">Instagram-Story mit 2–3 Slides</li><li data-en="Snapchat Spotlight and Story">Snapchat Spotlight und Story</li></ul>
+        </article>
+        <article class="wcard">
+          <h3 data-en="Brand ambassador">Marken&shy;botschafter</h3>
+          <p class="for" data-en="Long-term, with room for a real story.">Langfristig, mit Raum für eine echte Geschichte.</p>
+          <ul><li data-en="1 month: 2–3 videos plus Stories">1 Monat: 2–3 Videos plus Stories</li><li data-en="3 months: full campaign">3 Monate: komplette Kampagne</li><li data-en="6 months: full ambassador program">6 Monate: volles Botschafter-Programm</li></ul>
+        </article>
+      </div>
+      <p class="ask" data-en="Prices and all packages are in the media kit. Just ask by email.">Preise und alle Pakete stehen im Media-Kit. Einfach per Mail anfragen.</p>
+    </div>
+  </section>
+
+  <section class="band contact" id="kontakt">
+    <div class="in">
+      <div>
+        <h2 class="big" data-en="Let's make something people want to share.">Lass uns was machen, das man teilen will.</h2>
+        <p data-en="For collaborations, invitations and the media kit, just send a short email.">Für Kooperationen, Einladungen und das Media-Kit schreib eine kurze Mail.</p>
+        <div class="socials">
+          <a href="https://www.instagram.com/lebenwiekevin/"><svg class="i"><use href="#ig"/></svg>Instagram</a>
+          <a href="https://www.tiktok.com/@lebenwiekevin"><svg class="i"><use href="#tt"/></svg>TikTok</a>
+          <a href="https://www.snapchat.com/add/lebenwiekevin"><svg class="i"><use href="#sc"/></svg>Snapchat</a>
+        </div>
+      </div>
+      <a class="mailc" href="mailto:business@lebenwiekevin.com">
+        <small data-en="Email for inquiries">E-Mail für Anfragen</small>
+        <b>business@lebenwiekevin.com</b>
+        <span>Philip Knuth · Management</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<!-- ============ IMPRESSUM ============ -->
+<main id="v-impressum" hidden>
+  <div class="imp">
+    <a class="back" href="#start" data-en="← Back to home">← Zur Startseite</a>
+    <header class="head">
+      <h1 class="big" data-en="Legal notice">Impressum</h1>
+      <p class="scope" data-en="For lebenwiekevin.com and the @lebenwiekevin channels on <a href='https://www.instagram.com/lebenwiekevin/'>Instagram</a>, <a href='https://www.tiktok.com/@lebenwiekevin'>TikTok</a> and <a href='https://www.snapchat.com/add/lebenwiekevin'>Snapchat</a>. This English version is a translation; the German version is legally binding.">Für lebenwiekevin.com und die Kanäle @lebenwiekevin auf <a href="https://www.instagram.com/lebenwiekevin/">Instagram</a>, <a href="https://www.tiktok.com/@lebenwiekevin">TikTok</a> und <a href="https://www.snapchat.com/add/lebenwiekevin">Snapchat</a>.</p>
+    </header>
+
+    <section>
+      <h2 data-en="Information under § 5 DDG">Angaben gemäß § 5 DDG</h2>
+      <address class="addr">
+        Kevin Ushky<br>
+        <span class="co">c/o</span> Lebenwiekevin GbR<br>
+        Fellnerstraße 3<br>
+        60322 Frankfurt am Main
+      </address>
+    </section>
+
+    <section>
+      <h2 data-en="Contact">Kontakt</h2>
+      <dl>
+        <dt data-en="Phone">Telefon</dt>
+        <dd><a class="nowrap" href="tel:+4915150681661">+49 151 50681661</a></dd>
+        <dt data-en="Email">E-Mail</dt>
+        <dd><a href="mailto:business@lebenwiekevin.com">business@lebenwiekevin.com</a></dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2 data-en="Represented by">Vertreten durch</h2>
+      <p>Kevin Ushky, Philip Knuth<br><span class="co" data-en="Partners of Lebenwiekevin GbR">Gesellschafter der Lebenwiekevin GbR</span></p>
+    </section>
+
+    <section>
+      <h2 data-en="VAT ID">Umsatzsteuer-ID</h2>
+      <p><span data-en="VAT identification number under §&nbsp;27&nbsp;a of the German VAT Act (UStG):">Umsatzsteuer-Identifikationsnummer gemäß §&nbsp;27&nbsp;a Umsatzsteuergesetz:</span><br><b class="nowrap">DE456105647</b></p>
+    </section>
+
+    <section>
+      <h2 data-en="Responsible for content under § 18 (2) MStV">Verantwortlicher nach § 18 Abs. 2 MStV</h2>
+      <p>Kevin Ushky<br>c/o Lebenwiekevin GbR<br>Fellnerstraße 3<br>60322 Frankfurt am Main</p>
+    </section>
+
+    <section class="legal">
+      <h2 class="t" data-en="Disclaimer – Legal information">Disclaimer – Rechtliche Hinweise</h2>
+
+      <h3 data-en="§ 1 About the content">§ 1 Hinweis zu Inhalten</h3>
+      <p data-en="The content on Lebenwiekevin's channels is created with care. However, no guarantee is given that it is complete, accurate or up to date, especially for recommendations of restaurants, products or places. Prices, opening hours and offers can change at any time. Watching the content does not create a contractual relationship between users and the provider.">Die Inhalte auf den Kanälen von Lebenwiekevin werden mit Sorgfalt erstellt. Für Vollständigkeit, Richtigkeit und Aktualität der Inhalte, insbesondere bei Empfehlungen zu Restaurants, Produkten oder Orten, wird jedoch keine Gewähr übernommen. Preise, Öffnungszeiten und Angebote können sich jederzeit ändern. Das Ansehen der Inhalte begründet kein Vertragsverhältnis zwischen Nutzerinnen und Nutzern und dem Anbieter.</p>
+
+      <h3 data-en="§ 2 External links">§ 2 Externe Links</h3>
+      <p data-en="Posts, profiles and bios may contain links to third-party websites. Their operators alone are responsible for their content. No legal violations were apparent at the time of linking; the provider has no influence on how the linked pages are designed later. Constant monitoring without concrete evidence of a violation cannot reasonably be expected. If a violation becomes known, the link in question will be removed immediately.">Beiträge, Profile und Bio können Links zu Websites Dritter enthalten. Für deren Inhalte ist allein der jeweilige Betreiber verantwortlich. Zum Zeitpunkt der Verlinkung waren keine Rechtsverstöße erkennbar; auf die spätere Gestaltung der verlinkten Seiten hat der Anbieter keinen Einfluss. Eine laufende Kontrolle ohne konkreten Hinweis auf einen Rechtsverstoß ist nicht zumutbar. Wird ein Rechtsverstoß bekannt, wird der betreffende Link umgehend entfernt.</p>
+
+      <h3 data-en="§ 3 Copyright and related rights">§ 3 Urheber- und Leistungsschutzrechte</h3>
+      <p data-en="Videos, photos, texts and other content on these channels are protected by German copyright and related rights. Any use beyond what the law allows, such as downloading, re-uploading, editing or commercial use, requires the prior written consent of the provider or the respective rights holder. Third-party content is marked as such.">Videos, Fotos, Texte und sonstige Inhalte auf diesen Kanälen unterliegen dem deutschen Urheber- und Leistungsschutzrecht. Jede Nutzung außerhalb der gesetzlichen Grenzen, etwa Download, Reupload, Bearbeitung oder kommerzielle Verwendung, bedarf der vorherigen schriftlichen Zustimmung des Anbieters bzw. des jeweiligen Rechteinhabers. Inhalte Dritter sind als solche gekennzeichnet.</p>
+      <p data-en="Please send requests to use content to <a href='mailto:business@lebenwiekevin.com'>business@lebenwiekevin.com</a>.">Anfragen zur Nutzung von Inhalten bitte an <a href="mailto:business@lebenwiekevin.com">business@lebenwiekevin.com</a>.</p>
+    </section>
+
+    <p class="stand" data-en="As of December 2026">Stand: Dezember 2026</p>
+  </div>
+</main>
+
+<!-- ============ DATENSCHUTZ ============ -->
+<main id="v-datenschutz" hidden>
+  <div class="imp">
+    <a class="back" href="#start" data-en="← Back to home">← Zur Startseite</a>
+    <header class="head">
+      <h1 class="big" data-en="Privacy policy">Datenschutz­erklärung</h1>
+      <p class="scope" data-en="For lebenwiekevin.com. This English version is a translation; the German version is legally binding.">Für lebenwiekevin.com.</p>
+    </header>
+
+    <section>
+      <h2 data-en="In short">Kurz gesagt</h2>
+      <p class="short" data-en="This website sets no cookies and uses no analytics or advertising tools. It loads nothing from Google, Instagram, TikTok or other services: fonts and images come with the page itself. Data is only processed because the server has to deliver the page to you, and when you contact us.">Diese Website setzt keine Cookies und nutzt keine Analyse- oder Werbe-Tools. Sie lädt nichts von Google, Instagram, TikTok oder anderen Diensten nach: Schriften und Bilder kommen direkt mit der Seite. Daten fallen nur an, weil der Server dir die Seite ausliefern muss, und wenn du uns kontaktierst.</p>
+    </section>
+
+    <section>
+      <h2 data-en="Controller">Verantwortlich</h2>
+      <address class="addr">
+        Lebenwiekevin GbR<br>
+        <span class="co" data-en="represented by Kevin Ushky and Philip Knuth">vertreten durch Kevin Ushky und Philip Knuth</span><br>
+        Fellnerstraße 3<br>
+        60322 Frankfurt am Main
+      </address>
+      <dl>
+        <dt data-en="Email">E-Mail</dt>
+        <dd><a href="mailto:business@lebenwiekevin.com">business@lebenwiekevin.com</a></dd>
+      </dl>
+    </section>
+
+    <section class="legal">
+      <h2 class="t" data-en="What happens to your data">Was mit deinen Daten passiert</h2>
+
+      <h3 data-en="1. Visiting the website (hosting)">1. Aufruf der Website (Hosting)</h3>
+      <p data-en="This website is hosted on GitHub Pages, provided by GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. When you open the page, GitHub automatically processes the data this technically requires: your IP address, date and time, the address you requested, and information about your browser and device. According to GitHub, visitors' IP addresses are stored for security purposes. How long GitHub keeps these logs is decided by GitHub; we do not see or store this data ourselves.">Diese Website liegt bei GitHub Pages. Anbieter ist die GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Wenn du die Seite aufrufst, verarbeitet GitHub automatisch die Daten, die dafür technisch nötig sind: deine IP-Adresse, Datum und Uhrzeit, die aufgerufene Adresse sowie Angaben zu Browser und Gerät. Laut GitHub werden die IP-Adressen der Besucher aus Sicherheitsgründen gespeichert. Wie lange GitHub diese Protokolle aufbewahrt, bestimmt GitHub; wir selbst sehen und speichern diese Daten nicht.</p>
+      <p data-en="The legal basis is Art. 6(1)(f) GDPR. Our legitimate interest is to offer the website reliably and securely. Data may be transferred to the USA in the process. GitHub is certified under the EU-U.S. Data Privacy Framework, which is covered by an adequacy decision of the European Commission (Art. 45 GDPR). More in <a href='https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement'>GitHub's privacy statement</a>.">Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse ist, die Website zuverlässig und sicher anzubieten. Dabei können Daten in die USA übertragen werden. GitHub ist nach dem EU-US Data Privacy Framework zertifiziert, für das ein Angemessenheitsbeschluss der EU-Kommission gilt (Art. 45 DSGVO). Mehr dazu in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</p>
+
+      <h3 data-en="2. No cookies, no tracking">2. Keine Cookies, kein Tracking</h3>
+      <p data-en="We set no cookies and use no analytics, statistics or advertising services. Only if you switch the language (DE/EN) at the top does your browser save that choice in its local storage (localStorage), so the page appears in your language on your next visit. This stays on your device, is not sent to us and can be deleted at any time in your browser settings. The legal basis is Section 25(2) No. 2 TDDDG, as this is necessary for the function you asked for.">Wir setzen keine Cookies und nutzen keine Analyse-, Statistik- oder Werbe-Dienste. Nur wenn du oben die Sprache (DE/EN) umstellst, speichert dein Browser diese Wahl in seinem lokalen Speicher (localStorage). So erscheint die Seite beim nächsten Besuch in deiner Sprache. Diese Angabe bleibt auf deinem Gerät, wird nicht an uns gesendet und lässt sich jederzeit in den Browser-Einstellungen löschen. Rechtsgrundlage ist § 25 Abs. 2 Nr. 2 TDDDG, weil das für die von dir gewünschte Funktion nötig ist.</p>
+
+      <h3 data-en="3. Fonts">3. Schriften</h3>
+      <p data-en="The fonts Inter and Archivo Narrow are stored on this website itself. Opening the page makes no connection to Google Fonts or any other font service.">Die Schriften Inter und Archivo Narrow liegen direkt auf dieser Website. Beim Aufruf wird keine Verbindung zu Google Fonts oder anderen Schrift-Diensten hergestellt.</p>
+
+      <h3 data-en="4. Contact by email or phone">4. Kontakt per E-Mail oder Telefon</h3>
+      <p data-en="If you write to us or call us, we process your details (e.g. name, email address, phone number and message) to answer your request. The legal basis is Art. 6(1)(b) GDPR if it concerns a collaboration or contract, otherwise Art. 6(1)(f) GDPR (our interest in answering requests).">Wenn du uns schreibst oder anrufst, verarbeiten wir deine Angaben (z. B. Name, E-Mail-Adresse, Telefonnummer und Nachricht), um deine Anfrage zu beantworten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um eine Zusammenarbeit oder einen Vertrag geht, sonst Art. 6 Abs. 1 lit. f DSGVO (unser Interesse, Anfragen zu beantworten).</p>
+      <p data-en="Our mailbox runs on Google Workspace. Data may also be transferred to the USA in the process; Google is likewise certified under the EU-U.S. Data Privacy Framework. We delete your request once it has been dealt with, unless statutory retention periods apply, for example to business correspondence.">Unser E-Mail-Postfach läuft über Google Workspace. Dabei können Daten auch in die USA übertragen werden; Google ist ebenfalls nach dem EU-US Data Privacy Framework zertifiziert. Wir löschen deine Anfrage, wenn sie erledigt ist, außer gesetzliche Aufbewahrungsfristen gelten, zum Beispiel für Geschäftsbriefe.</p>
+
+      <h3 data-en="5. Links to other sites">5. Links zu anderen Seiten</h3>
+      <p data-en="This website contains links to Instagram, TikTok, Snapchat and newspaper articles. These are ordinary links: no content from these providers is embedded here, and no data is sent to them unless you click. After you click, the privacy policy of that site applies.">Auf dieser Website gibt es Links zu Instagram, TikTok, Snapchat und zu Zeitungsartikeln. Das sind normale Links: Inhalte dieser Anbieter werden hier nicht eingebunden, und es werden keine Daten an sie übertragen, solange du nicht klickst. Nach dem Klick gilt die Datenschutzerklärung der jeweiligen Seite.</p>
+
+      <h3 data-en="6. Your rights">6. Deine Rechte</h3>
+      <p data-en="You have the right of access (Art. 15 GDPR), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18) and data portability (Art. 20). You can object at any time to processing based on Art. 6(1)(f) GDPR (Art. 21). Just write to us at <a href='mailto:business@lebenwiekevin.com'>business@lebenwiekevin.com</a>.">Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18) und Datenübertragbarkeit (Art. 20). Gegen Verarbeitungen auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO kannst du jederzeit Widerspruch einlegen (Art. 21). Schreib uns dafür einfach an <a href="mailto:business@lebenwiekevin.com">business@lebenwiekevin.com</a>.</p>
+      <p data-en="You can also lodge a complaint with a data protection supervisory authority (Art. 77 GDPR), for example the <a href='https://datenschutz.hessen.de/'>Hessian Commissioner for Data Protection and Freedom of Information</a>.">Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren (Art. 77 DSGVO), zum Beispiel beim <a href="https://datenschutz.hessen.de/">Hessischen Beauftragten für Datenschutz und Informationsfreiheit</a>.</p>
+      <p data-en="There is no automated decision-making and no profiling.">Es gibt keine automatisierten Entscheidungen und kein Profiling.</p>
+    </section>
+
+    <p class="stand" data-en="As of December 2026">Stand: Dezember 2026</p>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="in">
+    <a class="brand" href="#start"><img src="img/logo.png" width="192" height="192" alt="">lebenwiekevin</a>
+    <p>© 2026 Lebenwiekevin GbR · Frankfurt am Main</p>
+    <nav>
+      <a href="https://www.instagram.com/lebenwiekevin/">Instagram</a>
+      <a href="https://www.tiktok.com/@lebenwiekevin">TikTok</a>
+      <a href="https://www.snapchat.com/add/lebenwiekevin">Snapchat</a>
+      <a href="#impressum" data-en="Legal notice">Impressum</a>
+      <a href="#datenschutz" data-en="Privacy">Datenschutz</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+{
+  const html = document.documentElement;
+  const start = document.getElementById('v-start');
+  const views = { impressum: document.getElementById('v-impressum'), datenschutz: document.getElementById('v-datenschutz') };
+  const links = document.querySelectorAll('.nav ul a');
+  const pb = document.getElementById('still');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let shown = false;
+
+  // Sprache: Deutsch steht im HTML. Englisch steht in data-en (Inhalt) und data-en-alt/-label/-tip (Attribute).
+  // Die deutschen Originale werden hier gemerkt, bevor die Laufbänder ihre Kopien anlegen.
+  const T = {
+    de: { impressum: 'Impressum – Lebenwiekevin', datenschutz: 'Datenschutz – Lebenwiekevin', pause: 'Bewegung anhalten', play: 'Bewegung starten' },
+    en: { impressum: 'Legal notice – Lebenwiekevin', datenschutz: 'Privacy policy – Lebenwiekevin', pause: 'Pause motion', play: 'Play motion' }
+  };
+  const texts = [...document.querySelectorAll('[data-en]')].map(el => ({ el, de: el.innerHTML, en: el.dataset.en }));
+  const attrs = [];
+  [['alt', 'data-en-alt'], ['aria-label', 'data-en-label'], ['data-tip', 'data-en-tip']].forEach(([a, k]) =>
+    document.querySelectorAll('[' + k + ']').forEach(el => attrs.push({ el, a, de: el.getAttribute(a), en: el.getAttribute(k) })));
+  const langBtns = document.querySelectorAll('.lang button');
+  let lang = 'de', view = '';
+  const setTitle = () => { document.title = view ? T[lang][view] : 'Lebenwiekevin'; };
+  const setPause = () => { pb.lastElementChild.textContent = T[lang][html.classList.contains('still') ? 'play' : 'pause']; };
+  const setLang = (l, save) => {
+    if (l !== lang) {
+      lang = l;
+      html.lang = l;
+      texts.forEach(x => { x.el.innerHTML = x[l]; });
+      attrs.forEach(x => x.el.setAttribute(x.a, x[l]));
+      if (shown) buildAll();
+    }
+    langBtns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.set === l)));
+    setPause();
+    setTitle();
+    if (save) { try { localStorage.setItem('lwk-lang', l); } catch (e) {} }
+  };
+  langBtns.forEach(b => b.addEventListener('click', () => setLang(b.dataset.set, true)));
+
+  // Menüpunkt des Abschnitts markieren, der gerade in der Mitte des Bildschirms ist
+  const setOn = id => links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + id));
+  if ('IntersectionObserver' in window) {
+    const spy = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) setOn(e.target.id); }), { rootMargin: '-45% 0px -54% 0px' });
+    ['start', 'themen', 'zahlen', 'presse', 'marken', 'kontakt'].forEach(id => spy.observe(document.getElementById(id)));
+  }
+
+  // Ansicht wechseln: Startseite, #impressum oder #datenschutz
+  const pageLinks = document.querySelectorAll('a[href="#impressum"], a[href="#datenschutz"]');
+  const route = () => {
+    const h = location.hash.slice(1);
+    view = Object.prototype.hasOwnProperty.call(views, h) ? h : '';
+    start.hidden = !!view;
+    for (const k in views) views[k].hidden = k !== view;
+    pageLinks.forEach(a => {
+      if (view && a.getAttribute('href') === '#' + view) a.setAttribute('aria-current', 'page');
+      else a.removeAttribute('aria-current');
+    });
+    if (view) setOn(view);
+    setTitle();
+    if (view || h === 'start') window.scrollTo(0, 0);
+    else if (h) document.getElementById(h)?.scrollIntoView();
+    const was = shown;
+    shown = !view;
+    if (shown && !was) buildAll();
+  };
+
+  // Laufbänder: Inhalt so oft klonen, dass die Schleife nahtlos läuft
+  const marqs = [...document.querySelectorAll('[data-marq]')];
+  const build = m => {
+    const t = m.querySelector('.track');
+    t.querySelectorAll('[data-clone]').forEach(c => c.remove());
+    if (reduce || !m.offsetWidth) { m.classList.remove('run'); return; }
+    m.classList.add('run');
+    const items = [...t.children];
+    const addSet = () => items.forEach(it => {
+      const c = it.cloneNode(true);
+      c.dataset.clone = '';
+      c.setAttribute('aria-hidden', 'true');
+      c.querySelectorAll('img').forEach(i => { i.alt = ''; });
+      t.appendChild(c);
+    });
+    addSet();
+    const period = t.children[items.length].offsetLeft - items[0].offsetLeft;
+    let n = 0;
+    while (t.scrollWidth < m.clientWidth + period + 8 && n++ < 20) addSet();
+    t.style.setProperty('--w', period + 'px');
+    t.style.setProperty('--dur', (period / (+m.dataset.speed || 50)).toFixed(1) + 's');
+  };
+  function buildAll() { marqs.forEach(build); }
+
+  let lastW = innerWidth, timer;
+  addEventListener('resize', () => {
+    if (innerWidth === lastW) return;
+    lastW = innerWidth;
+    clearTimeout(timer);
+    timer = setTimeout(buildAll, 200);
+  });
+  if (document.fonts) document.fonts.ready.then(() => { if (!start.hidden) buildAll(); });
+
+  // Zahlen hochzählen und Balken wachsen lassen, sobald sie ins Bild kommen.
+  // Zahl, Vorsatz und Einheit werden aus dem fertigen Text gelesen, also passt es in beiden Sprachen.
+  const count = el => {
+    const m = el.textContent.match(/^(\D*)(\d+)(.*)$/);
+    if (!m) return;
+    const [final, p, num, s] = m, end = +num, l0 = lang;
+    const t0 = performance.now(), dur = 1400;
+    const tick = now => {
+      if (lang !== l0) return;
+      const k = Math.max(0, Math.min(1, (now - t0) / dur));
+      el.textContent = k < 1 ? p + Math.round(end * (1 - (1 - k) ** 3)) + s : final;
+      if (k < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  };
+  if (!reduce && 'IntersectionObserver' in window) {
+    const seen = new IntersectionObserver(entries => entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      seen.unobserve(e.target);
+      if (document.hidden) return;
+      if (e.target.hasAttribute('data-count')) count(e.target);
+      else e.target.classList.add('go');
+    }), { threshold: 0.2 });
+    document.querySelectorAll('[data-count],[data-grow]').forEach(el => seen.observe(el));
+  }
+
+  // Knopf: alle Bewegungen anhalten und wieder starten
+  if (!reduce) {
+    pb.hidden = false;
+    pb.addEventListener('click', () => {
+      html.classList.toggle('still');
+      setPause();
+    });
+  }
+
+  // Start: gespeicherte Wahl, sonst Sprache des Browsers (Deutsch oder Englisch)
+  let saved = null;
+  try { saved = localStorage.getItem('lwk-lang'); } catch (e) {}
+  setLang(saved === 'de' || saved === 'en' ? saved : (/^de/i.test(navigator.language || 'de') ? 'de' : 'en'));
+
+  window.addEventListener('hashchange', route);
+  route();
+}
+</script>
+</body>
+</html>

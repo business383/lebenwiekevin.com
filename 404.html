@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Seite nicht gefunden – Lebenwiekevin</title>
+<link rel="icon" href="/img/logo.png">
+<script>
+// Alte Adressen (z. B. vom früheren Datenschutz-Dienst) auf die passende Ansicht der neuen Seite umleiten
+{
+  const p = location.pathname.toLowerCase();
+  const to = /datenschutz|privacy/.test(p) ? '/#datenschutz' : /impressum|imprint|legal/.test(p) ? '/#impressum' : '';
+  if (to) location.replace(to);
+}
+</script>
+<style>
+@font-face{font-family:"Archivo Narrow";font-weight:600 700;font-display:swap;src:url(/fonts/archivo-narrow-latin.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:400 700;font-display:swap;src:url(/fonts/inter-latin.woff2) format("woff2")}
+:root{color-scheme:light dark}
+body{margin:0;min-height:100vh;box-sizing:border-box;display:grid;place-items:center;padding:24px;background:light-dark(#f6f3ea,#0c1f19);color:light-dark(#12382e,#eef0e6);font:17px/1.5 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;text-align:center}
+img{display:block;width:96px;height:96px;border-radius:50%;margin:0 auto 20px}
+h1{font-family:"Archivo Narrow","Arial Narrow",Arial,sans-serif;font-weight:700;text-transform:uppercase;font-size:clamp(40px,9vw,64px);line-height:.95;margin:0 0 14px;text-wrap:balance}
+p{margin:0 0 4px;color:light-dark(#566b61,#a9b8ae)}
+a{display:inline-flex;align-items:center;min-height:48px;margin-top:22px;padding:0 24px;border-radius:999px;background:#f4c843;color:#12382e;font-weight:700;text-decoration:none}
+a:focus-visible{outline:3px solid light-dark(#12382e,#f4c843);outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+  <img src="/img/logo.png" alt="">
+  <h1>Hier gibt’s nichts zu essen.</h1>
+  <p>Diese Seite gibt es nicht (mehr).</p>
+  <p lang="en">This page doesn’t exist.</p>
+  <a href="/">Zur Startseite · Home</a>
+</main>
+</body>
+</html>
